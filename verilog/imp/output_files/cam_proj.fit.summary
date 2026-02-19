@@ -1,0 +1,16 @@
+Fitter Status : Successful - Thu Feb 19 05:41:34 2026
+Quartus Prime Version : 17.1.0 Build 590 10/25/2017 SJ Lite Edition
+Revision Name : cam_proj
+Top-level Entity Name : cam_proj_top
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 7,495 / 22,320 ( 34 % )
+    Total combinational functions : 7,031 / 22,320 ( 32 % )
+    Dedicated logic registers : 2,495 / 22,320 ( 11 % )
+Total registers : 2495
+Total pins : 87 / 154 ( 56 % )
+Total virtual pins : 0
+Total memory bits : 407,583 / 608,256 ( 67 % )
+Embedded Multiplier 9-bit elements : 25 / 132 ( 19 % )
+Total PLLs : 2 / 4 ( 50 % )

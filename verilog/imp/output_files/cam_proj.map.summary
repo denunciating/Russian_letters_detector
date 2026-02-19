@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Thu Feb 19 05:40:07 2026
+Quartus Prime Version : 17.1.0 Build 590 10/25/2017 SJ Lite Edition
+Revision Name : cam_proj
+Top-level Entity Name : cam_proj_top
+Family : Cyclone IV E
+Total logic elements : 7,756
+    Total combinational functions : 7,018
+    Dedicated logic registers : 2,495
+Total registers : 2495
+Total pins : 87
+Total virtual pins : 0
+Total memory bits : 407,583
+Embedded Multiplier 9-bit elements : 25
+Total PLLs : 2
